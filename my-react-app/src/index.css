@@ -1,0 +1,82 @@
+/* Custom CSS variables and overrides for Bootstrap */
+:root {
+  --bs-font-sans-serif: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Dark theme variables */
+[data-bs-theme="dark"] {
+  --bs-body-color: rgba(255, 255, 255, 0.87);
+  --bs-body-bg: #242424;
+  --bs-link-color: #646cff;
+  --bs-link-hover-color: #535bf2;
+}
+
+/* Light theme variables */
+[data-bs-theme="light"] {
+  --bs-body-color: #213547;
+  --bs-body-bg: #ffffff;
+  --bs-link-hover-color: #747bff;
+}
+
+/* Custom link styles */
+a {
+  font-weight: 500;
+  text-decoration: inherit;
+}
+
+/* Full height body */
+body {
+  min-height: 100vh;
+}
+
+/* Large heading style */
+.display-large {
+  font-size: 3.2rem;
+  line-height: 1.1;
+}
+
+/* Custom button styles */
+.btn-custom {
+  border-radius: 8px;
+  padding: 0.6rem 1.2rem;
+  font-weight: 500;
+  transition: border-color 0.25s;
+}
+
+.btn-custom:hover {
+  border-color: #646cff;
+}
+
+/* Dark theme button */
+[data-bs-theme="dark"] .btn-custom {
+  background-color: #1a1a1a;
+  border-color: transparent;
+  color: white;
+}
+
+/* Light theme button */
+[data-bs-theme="light"] .btn-custom {
+  background-color: #f9f9f9;
+  border-color: transparent;
+  color: #213547;
+}
+
+/* Media query for reduced motion */
+@media (prefers-reduced-motion: no-preference) {
+  .logo-spin {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
